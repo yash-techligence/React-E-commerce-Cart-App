@@ -1,16 +1,95 @@
-# React + Vite
+React E-commerce Cart App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive React E-commerce Shopping Cart application built using React.js, Vite, Tailwind CSS, Context API, and useReducer. This project demonstrates advanced React Hooks concepts, global state management, performance optimization, reusable custom hooks, and scalable frontend architecture.
 
-Currently, two official plugins are available:
+Features
+Product listing using DummyJSON API
+Responsive modern UI
+Add to Cart functionality
+Remove from Cart
+Increase/Decrease product quantity
+Dynamic cart total calculation
+Cart sidebar/drawer
+Checkout summary page
+Global state management using Context API + useReducer
+Custom hooks (useProducts, useCart)
+Search and category filtering
+Sorting by price/rating
+LocalStorage cart persistence
+Dark mode support
+React.memo optimization
+useMemo and useCallback optimization
+Lazy loading using React.lazy and Suspense
+Fully responsive design
+React Router navigation
+Tech Stack
+React.js
+Vite
+Tailwind CSS
+Context API
+useReducer
+React Router DOM
+DummyJSON API
+API Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+DummyJSON Products API
 
-## React Compiler
+https://dummyjson.com/products?limit=100
+Folder Structure
+src/
+│
+├── components/
+├── context/
+├── hooks/
+├── pages/
+├── reducers/
+├── assets/
+├── App.jsx
+├── main.jsx
+└── index.css
+Installation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clone the repository:
 
-## Expanding the ESLint configuration
+git clone https://github.com/yash-techligence/React-E-commerce-Cart-App.git
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Navigate to project folder:
+
+cd React-E-commerce-Cart-App
+
+Install dependencies:
+
+npm install
+
+Run development server:
+
+npm run dev
+Learning Concepts Covered
+JSX
+Component Composition
+Props Drilling
+useState
+useEffect
+useContext
+useReducer
+Conditional Rendering
+Lists & Keys
+Lifting State Up
+Custom Hooks
+React.memo
+useMemo
+useCallback
+Code Splitting
+Lazy Loading
+Performance Optimization
+Performance Optimization
+Product cards optimized using React.memo
+Expensive calculations optimized using useMemo
+Event handlers optimized using useCallback
+Prevented unnecessary component re-renders
+
+Author
+
+Yash Sawant
+B.Tech Robotics & AI Student
+COEP Technological University
